@@ -1,0 +1,20 @@
+[project]
+name = "server"
+version = "0.1.0"
+description = "FastAPI backend (Vercel compatible)"
+readme = "README.md"
+
+# ⚠️ IMPORTANT: Vercel supports up to Python 3.12
+requires-python = ">=3.12"
+
+dependencies = [
+    "argon2-cffi==25.1.0",
+    "fastapi==0.121.1",
+    "openai>=2.11.0",
+    "passlib==1.7.4",
+    "pydantic[email]==2.12.4",
+    "pyjwt==2.10.1",
+    "pymongo==4.15.3",
+    "python-dotenv==1.2.1",
+    "uvicorn==0.38.0",
+]

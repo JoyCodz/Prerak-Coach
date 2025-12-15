@@ -1,0 +1,7 @@
+/build/
+/nbproject/private/
+/dist/
+/out/
+/test/
+*.class
+*.log

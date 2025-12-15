@@ -1,0 +1,19 @@
+/Client/build/
+/Client/nbproject/private/
+/Client/dist/
+/Client/out/
+/Client/test/
+/Client/*.class
+/Client/*.log
+
+# Python-generated files
+/Server/__pycache__/
+/Server/*.py[oc]
+/Server/build/
+/Server/dist/
+/Server/wheels/
+/Server/*.egg-info
+/Server//test.py
+
+# Virtual environments
+/Server/.venv
